@@ -1,0 +1,78 @@
+/*
+ * TEMA DA INOVAPRO (instituição fictícia) — ÚNICO lugar para ajustar cores.
+ * Todo o restante do CSS e do JS lê estas variáveis; não há cores fixas em outros arquivos.
+ * O roxo principal foi amostrado do arquivo Logoinova.png (rgb 86, 18, 105) e o cinza do mesmo logo.
+ */
+:root {
+  /* ---- Marca ---- */
+  --cor-primaria: #561269;          /* roxo do logo: botões, títulos, destaques */
+  --cor-primaria-escura: #3f0d4e;   /* hover, gradientes */
+  --cor-primaria-clara: #f1e6f5;    /* fundos de chips, ícones, selos */
+  --cor-primaria-suave: #f9f4fb;    /* fundos de blocos de apoio */
+  --cor-primaria-borda: #dcc3e6;
+  --cor-sobre-primaria: #ffffff;    /* texto sobre roxo */
+  --cor-sobre-primaria-2: #ecdcf2;  /* texto secundário sobre roxo */
+  --cor-foco: #b06ac9;              /* anel de foco do teclado */
+
+  /* ---- Neutros ---- */
+  --cor-cinza-logo: #757575;        /* cinza do arco do logo */
+  --cor-texto: #241a2b;
+  --cor-texto-2: #5a5163;
+  --cor-linha: #e4dce8;
+  --cor-linha-suave: #f0ebf3;
+  --cor-fundo: #f6f3f8;
+  --cor-superficie: #ffffff;
+  --cor-trilha: #eee8f1;            /* fundo de barras e do arco */
+  --cor-trilha-listra: #f6f2f8;
+  --cor-realce-fundo-1: rgba(86, 18, 105, .10);   /* brilhos suaves do fundo da capa */
+  --cor-realce-fundo-2: rgba(117, 117, 117, .10);
+  --sombra: 0 1px 2px rgba(60, 20, 80, .06), 0 8px 24px rgba(60, 20, 80, .07);
+  --sombra-controle: 0 1px 4px rgba(0, 0, 0, .25);
+  --sombra-destaque: 0 2px 4px rgba(60, 20, 80, .12), 0 16px 36px rgba(86, 18, 105, .28);
+
+  /* ---- Módulos indisponíveis (capa) ---- */
+  --cor-indisp-fundo: #eeecf0;
+  --cor-indisp-borda: #c4bfcb;
+  --cor-indisp-titulo: #4a4352;
+  --cor-indisp-texto: #5d5666;
+  --cor-indisp-icone-fundo: #dfdbe3;
+  --cor-indisp-icone: #666070;
+  --cor-indisp-selo-fundo: #dfdbe3;
+  --cor-indisp-selo-texto: #4a4352;
+
+  /* ---- Significado dos resultados (não usar para outra finalidade) ---- */
+  --cor-favoravel: #1f7a4d;
+  --cor-favoravel-fundo: #e3f3ea;
+  --cor-moderado: #a97f00;
+  --cor-moderado-fundo: #fbf2cc;
+  --cor-desfavoravel: #a63a3a;
+  --cor-desfavoravel-fundo: #f8e4e4;
+  --cor-sem-dados: #757575;
+  --cor-sem-dados-fundo: #ececec;
+
+  /* ---- Cinco níveis da classificação de viabilidade (muito baixa → muito alta) ---- */
+  --cor-nivel-1: #a63a3a;  --cor-nivel-1-fundo: #f8e4e4;   /* muito baixas: vermelho */
+  --cor-nivel-2: #c4621f;  --cor-nivel-2-fundo: #fbe6d6;   /* baixas: laranja */
+  --cor-nivel-3: #a97f00;  --cor-nivel-3-fundo: #fbf2cc;   /* intermediárias: amarelo escuro (número branco legível) */
+  --cor-nivel-4: #5f8f2e;  --cor-nivel-4-fundo: #e9f3dc;   /* altas: verde-claro */
+  --cor-nivel-5: #1f7a4d;  --cor-nivel-5-fundo: #d5eddf;   /* muito altas: verde-escuro */
+
+  /* ---- Tabelas: linha alternada (branco / roxo claro) ---- */
+  --cor-tabela-listra: #f8f2fb;
+  --cor-tabela-cabecalho: #d9c2e5;
+
+  /* ---- Origem do dado (selos) ---- */
+  --cor-selo-real-fundo: #e6f0fa;
+  --cor-selo-real-texto: #1d4f7a;
+  --cor-selo-sim-fundo: #efe7f3;
+  --cor-selo-sim-texto: #561269;
+
+  /* ---- Gráficos: cada parte do estudo tem uma cor (roxos = demanda/mercado/concorrência, cinzas = rede/financeiro) ---- */
+  --serie-demanda: #561269;
+  --serie-mercado: #8a4a9e;
+  --serie-concorrencia: #c29bd0;
+  --serie-rede: #757575;
+  --serie-financeiro: #3b3844;
+  --serie-homens: #561269;          /* pirâmide etária */
+  --serie-mulheres: #b06ac9;
+}

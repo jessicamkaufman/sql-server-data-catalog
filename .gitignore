@@ -1,0 +1,34 @@
+# Material de apoio e ferramentas locais
+naofazempartedoapp/
+naofazpartedoappcatalogo/
+_apoio/
+.claude/
+CLAUDE.md
+.wrangler/
+.vscode/
+.idea/
+
+# Credenciais e configurações locais
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+
+# Dados e planilhas exportadas
+*.xlsx
+*.xls
+*.csv
+
+# Dependências, logs e temporários
+node_modules/
+__pycache__/
+*.log
+*.tmp
+*.bak
+~$*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

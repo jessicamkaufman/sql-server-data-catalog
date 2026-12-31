@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de Dados SQL Server · InovaPro (empresa fictícia)</title>
+  <meta name="description" content="Catálogo de dados SQL Server de demonstração: bancos, schemas, tabelas, views, colunas, amostras, relacionamentos e consultas. A InovaPro é uma empresa fictícia e os registros são sintéticos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jessicamkaufman.github.io/sql-server-data-catalog/">
+  <meta property="og:title" content="Catálogo de Dados SQL Server (demonstração)">
+  <meta property="og:description" content="Projeto de portfólio: metadados sintéticos gerados e validados em Python, com pesquisa global, relacionamentos e consultas T-SQL. Empresa fictícia.">
+  <meta property="og:image" content="https://jessicamkaufman.github.io/sql-server-data-catalog/docs/capturas/00-capa-linkedin.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="2880">
+  <meta property="og:image:height" content="1508">
+  <meta property="og:image:alt" content="Catálogo de dados com a árvore de bancos e o diagrama de relacionamentos de uma tabela">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo-inovapro.png" type="image/png">
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/catalogo.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topo">
+    <button type="button" class="menu-btn" id="menu-btn" aria-controls="lateral" aria-expanded="false" aria-label="Abrir navegação">☰</button>
+    <a class="marca" href="#/catalogo">
+      <img src="assets/logo-inovapro.png" alt="InovaPro">
+      <b>Catálogo de Dados <span>SQL Server</span></b>
+    </a>
+    <form class="busca" role="search" id="form-busca">
+      <label class="vis" for="busca">Pesquisa global</label>
+      <input id="busca" type="search" autocomplete="off" spellcheck="false" placeholder="Pesquisar tabela, view, coluna, descrição ou termo de negócio">
+      <kbd>/</kbd>
+    </form>
+    <a class="topo__link" href="#/glossario">Glossário</a>
+    <span class="selo-demo" title="Empresa, servidores, metadados e registros são fictícios. Só os dados territoriais são públicos (IBGE e Ipeadata). Não há conexão com banco de dados.">Demonstração · dados sintéticos</span>
+  </header>
+  <p class="faixa-demo">Demonstração · empresa fictícia, dados sintéticos <a href="#/glossario">Glossário</a></p>
+
+  <div class="corpo">
+    <aside class="lateral" id="lateral" aria-label="Navegação pelos objetos"></aside>
+    <main id="conteudo" tabindex="-1">
+      <noscript><p class="vazio">Este catálogo precisa de JavaScript.</p></noscript>
+    </main>
+  </div>
+
+  <p id="aviso" class="aviso" role="status" aria-live="polite"></p>
+
+  <script src="js/dados.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

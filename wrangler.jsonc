@@ -1,0 +1,6 @@
+{
+  // Cloudflare Workers, somente arquivos estáticos: publica esta pasta, menos o que está em .assetsignore
+  "name": "sql-server-data-catalog",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}
